@@ -121,7 +121,6 @@ class FolderDropHandler implements DroppableHandler {
         xPosition,
         yPosition,
     }: DropJournalFolderInput): Promise<NoteDocument<Scene | null> | undefined> {
-        // @ts-expect-error not typed for some reason
         return NoteDocument.create(
             {
                 entryId: entry.id,
