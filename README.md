@@ -53,7 +53,7 @@
   - **Roll Tables**, **Cards**, and **Macros** - dropped images
 - Drop an exported `.json` file onto its sidebar directory or an open compendium to import it as a new document
 
-![Dropping Actors](https://www.dfreds-modules.com/assets/images/droppables-0301af60368fe6df1201ade8f7c98bf7.gif)
+![Dropping Actors](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/droppables/img/droppables.gif)
 
 ## Getting Started
 
