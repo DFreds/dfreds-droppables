@@ -35,6 +35,14 @@
     <b>DFreds Droppables</b> is a FoundryVTT module which allows you to drag and drop an entire folder of tokens or journal entries onto the canvas, upload files for tokens, tiles, sounds, or notes, and drop files directly onto sidebar directories to instantly create the matching documents.
 </p>
 
+## Overview
+
+Droppables lets you drag and drop more things into Foundry. Drop a folder of
+actors or journal entries onto the canvas to place everything in it. Drop a file
+onto the canvas to upload it and create a token, tile, sound, or note, depending
+on the active layer. Drop a file onto a sidebar directory to create a document
+that uses it, or drop an exported `.json` file there to import it.
+
 ## Features
 
 - Easily drop entire folders of actors onto the canvas in a stack, line, or randomly
@@ -53,7 +61,7 @@
   - **Roll Tables**, **Cards**, and **Macros** - dropped images
 - Drop an exported `.json` file onto its sidebar directory or an open compendium to import it as a new document
 
-![Dropping Actors](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/droppables/img/droppables.gif)
+![Dropping a folder of actors onto the canvas as a line](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/droppables/img/droppables.gif)
 
 ## Getting Started
 
