@@ -58,7 +58,12 @@ async function promptDropActors(input: DropActorsInput, { allowCount = false } =
     const levelElevation = getActiveLevelElevation();
     const elevationAboveLevel = (input.elevation ?? levelElevation) - levelElevation;
 
+    const explanation = game.i18n.localize(
+        allowCount ? "Droppables.DropActorExplanation" : "Droppables.DropExplanation",
+    );
+
     const content = await renderTemplate("modules/dfreds-droppables/templates/drop-dialog.hbs", {
+        explanation,
         dropStyles,
         savedDropStyle: settings.lastUsedDropStyle,
         startingElevation: elevationAboveLevel ? Math.round(elevationAboveLevel) : null,
@@ -67,7 +72,7 @@ async function promptDropActors(input: DropActorsInput, { allowCount = false } =
 
     return DialogV2.confirm({
         window: {
-            title: game.i18n.localize("Droppables.DropActorsFolder"),
+            title: game.i18n.localize(allowCount ? "Droppables.DropActor" : "Droppables.DropActorsFolder"),
             controls: [],
         },
         content,

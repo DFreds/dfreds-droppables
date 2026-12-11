@@ -1,13 +1,15 @@
 {
     "Droppables": {
         "DropActorsFolder": "Drop Actors Folder",
+        "DropActor": "Drop Actor",
         "DropButton": "Drop",
         "DropStyle": "Drop Style",
-        "DropExplanation": "How would you like to arrange the actors in the folder on the canvas?",
-        "StackedUp": "Stacked Up",
-        "Randomly": "Randomly",
-        "HorizontalLine": "Left to Right Line",
-        "VerticalLine": "Top to Bottom Line",
+        "DropExplanation": "Choose how to arrange the actors in the folder on the canvas.",
+        "DropActorExplanation": "Choose how many tokens to place and how to arrange them on the canvas.",
+        "StackedUp": "Stack",
+        "Randomly": "Random",
+        "HorizontalLine": "Horizontal Line",
+        "VerticalLine": "Vertical Line",
         "Elevation": "Elevation",
         "ElevationOptional": "Elevation (optional)",
 
@@ -31,23 +33,23 @@
         "Confirm": "Confirm",
 
         "SettingDropStyle": "Drop Style",
-        "SettingDropStyleHint": "This is how the items in the folder will be dropped onto the canvas. Choosing \"Dialog\" will prompt you each time for one of the options.",
+        "SettingDropStyleHint": "How actors in a dropped folder are arranged on the canvas. Choose \"Dialog\" to prompt each time.",
         "SettingDropStyleDialog": "Dialog",
         "SettingDropStyleStack": "Stack",
         "SettingDropStyleRandom": "Random",
         "SettingDropStyleHorizontalLine": "Horizontal Line",
         "SettingDropStyleVerticalLine": "Vertical Line",
 
-        "SettingEnableCanvasDragUpload": "Enable Canvas Drag/Upload",
-        "SettingEnableCanvasDragUploadHint": "If enabled, you can drag and upload tokens, tiles, audio, and journal entries onto the canvas based on the selected layer.",
+        "SettingEnableCanvasDragUpload": "Enable Canvas Drag and Upload",
+        "SettingEnableCanvasDragUploadHint": "Drag and drop local files onto the canvas to upload them and create tokens, tiles, sounds, or notes based on the active layer.",
 
-        "SettingEnableSidebarDragUpload": "Enable Sidebar Drag/Upload",
-        "SettingEnableSidebarDragUploadHint": "If enabled, you can drag files onto a sidebar directory to automatically create a document of that type. Dropped media (images, audio, PDFs, etc.) is uploaded and assigned, and dropped JSON exports are imported.",
+        "SettingEnableSidebarDragUpload": "Enable Sidebar Drag and Upload",
+        "SettingEnableSidebarDragUploadHint": "Drop local files onto a sidebar directory to create matching documents. Media files are uploaded and assigned, and JSON exports are imported.",
 
-        "SettingEnableUnlinkedActorDropHandler": "Enable Unlinked Actor Drop Handler",
-        "SettingEnableUnlinkedActorDropHandlerHint": "If enabled, dropping an unlinked actor onto the canvas shows a dialog that asks how many tokens to create. Hold Shift while dropping to show the dialog even when this setting is off.",
+        "SettingEnableUnlinkedActorDropHandler": "Prompt for Unlinked Actor Count",
+        "SettingEnableUnlinkedActorDropHandlerHint": "Show a dialog asking how many tokens to place when dropping an unlinked actor onto the canvas. Hold Shift while dropping to show the dialog even when this setting is off.",
 
-        "CountForSingleToken": "How many tokens?",
+        "CountForSingleToken": "Number of Tokens",
 
         "DroppedImage": "Dropped Image",
         "DroppedMedia": "Dropped Media"
