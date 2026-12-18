@@ -1,34 +1,57 @@
 {
     "Droppables": {
-        "DropActorsFolder": "Colocar Carpeta de Actores",
+        "DropActorsFolder": "Colocar carpeta de actores",
+        "DropActor": "Colocar actor",
         "DropButton": "Colocar",
-        "DropStyle": "Colocar Estilo",
-        "DropExplanation": "¿Cómo le gustaría distribuir los actores de la carpeta en el lienzo?",
-        "StackedUp": "Apilados",
-        "Randomly": "Al Azar",
-        "HorizontalLine": "En Fila de Izquierda a Derecha",
-        "VerticalLine": "En Fila de Arriba hacia Abajo",
+        "DropStyle": "Estilo de colocación",
+        "DropExplanation": "Elige cómo organizar los actores de la carpeta en el lienzo.",
+        "DropActorExplanation": "Elige cuántos tokens colocar y cómo organizarlos en el lienzo.",
+        "StackedUp": "Apilar",
+        "Randomly": "Al azar",
+        "HorizontalLine": "Línea horizontal",
+        "VerticalLine": "Línea vertical",
         "Elevation": "Elevación",
         "ElevationOptional": "Elevación (opcional)",
 
-        "DropJournalFolder": "Colocar carpeta de Diario",
-        "DropJournalFolderExplanation": "¿Colocar todos los registros del diario {folderName} como marcadores?",
+        "NoUploadFiles": "No tienes permiso para subir archivos.",
+        "NoCreateJournals": "No tienes permiso para crear diarios.",
+        "NoCreateNotes": "No tienes permiso para crear notas.",
+        "NoCreateTokens": "No tienes permiso para crear tokens.",
+        "NoCreateActors": "No tienes permiso para crear actores.",
+        "NoCreateDocuments": "No tienes permiso para crear documentos de este tipo.",
+        "ImportFailed": "No se pudo importar {fileName}. Es posible que no contenga datos válidos para este directorio.",
+        "SelectDocumentTypes": "Seleccionar tipos de documento",
+        "NewPlaylist": "Nueva lista de reproducción",
 
-        "ActorUploadExplanation": "Seleccione el tipo de actor para cada archivo.",
-        "TokenActorTypes": "Tipos de Actor de Token",
+        "DropJournalFolder": "Colocar carpeta de diarios",
+        "DropJournalFolderExplanation": "¿Colocar todas las entradas de diario de {folderName} como marcadores?",
+        "JournalSceneName": "Nota en escena: {name} - {dateTime}",
+
+        "ActorUploadExplanation": "Selecciona el tipo de actor para cada archivo.",
+        "ItemUploadExplanation": "Selecciona el tipo de objeto para cada archivo.",
+        "TokenActorTypes": "Tipos de actor de token",
         "Confirm": "Confirmar",
 
-        "SettingDropStyle": "Colocar Estilo",
-        "SettingDropStyleHint": "Así es como los ítemes de la carpeta se colocarían en el lienzo. Elegir \"Ventana de Diálogo\" pedirá seleccionar una opción para cada uno.",
-        "SettingDropStyleDialog": "Ventana de Diálogo",
+        "SettingDropStyle": "Estilo de colocación",
+        "SettingDropStyleHint": "Cómo se organizan en el lienzo los actores de una carpeta al soltarla. Elige \"Diálogo\" para preguntar cada vez.",
+        "SettingDropStyleDialog": "Diálogo",
         "SettingDropStyleStack": "Apilar",
         "SettingDropStyleRandom": "Al azar",
-        "SettingDropStyleHorizontalLine": "Línea Horizontal",
-        "SettingDropStyleVerticalLine": "Línea Vertical",
+        "SettingDropStyleHorizontalLine": "Línea horizontal",
+        "SettingDropStyleVerticalLine": "Línea vertical",
 
-        "SettingEnableCanvasDragUpload": "Habilitar Arrastrar/Cargar en el Lienzo",
-        "SettingEnableCanvasDragUploadHint": "Si está habilitado, puede arrastrar y cargar tokens, mosaicos, audio y entradas de diario en el lienzo según la capa seleccionada.",
+        "SettingEnableCanvasDragUpload": "Habilitar arrastrar y subir en el lienzo",
+        "SettingEnableCanvasDragUploadHint": "Arrastra y suelta archivos locales en el lienzo para subirlos y crear tokens, baldosas, sonidos o notas según la capa activa.",
 
-        "CountForSingleToken": "¿Cuántos tokens?"
+        "SettingEnableSidebarDragUpload": "Habilitar arrastrar y subir en la barra lateral",
+        "SettingEnableSidebarDragUploadHint": "Suelta archivos locales en un directorio de la barra lateral para crear los documentos correspondientes. Los archivos multimedia se suben y asignan, y los archivos JSON exportados se importan.",
+
+        "SettingEnableUnlinkedActorDropHandler": "Preguntar cantidad para actores no vinculados",
+        "SettingEnableUnlinkedActorDropHandlerHint": "Muestra un cuadro de diálogo para preguntar cuántos tokens colocar al soltar un actor no vinculado en el lienzo. Mantén presionada la tecla Shift al soltar para mostrar el cuadro de diálogo incluso cuando esta opción está deshabilitada.",
+
+        "CountForSingleToken": "Número de tokens",
+
+        "DroppedImage": "Imagen soltada",
+        "DroppedMedia": "Archivo multimedia soltado"
     }
 }
